@@ -1262,7 +1262,7 @@ highlight.js@^11.10.0, highlight.js@^11.12.0:
   resolved "https://registry.yarnpkg.com/highlight.js/-/highlight.js-11.12.0.tgz#470d918fd556a76debc40fe5e4b540b6b9cb9890"
   integrity sha512-nbfWpyRMcMrPMmDwJB+dhX/eiaPKtc2RB+0QZskqJ3WjRA/FDS0e9hZrx8EC/lbEv8gXy98FcDbNa/dspAaJMg==
 
-honkit@^6.2.5:
+honkit@^6.2.6:
   version "6.2.6"
   resolved "https://registry.yarnpkg.com/honkit/-/honkit-6.2.6.tgz#c9d8fd7e1937a00597b8d112900d1ded124a09d2"
   integrity sha512-rSFKdxF+TksC6z6TxysEnabamKZfUXN5RH8Y7YUQOM3Vx2Ygp8kGe52/XhkX5h7NniiJ0z3NsVrxmM3l7iEUBg==
