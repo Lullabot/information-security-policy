@@ -1,4 +1,4 @@
-#Security Handbook Management
+# Security Handbook Management
 
 ## Branches
 There are two permanent branches of the security handbook, the master branch, which contains the handbook pages that pertain to Lullabot employees, and the contractors branch, which contains the handbook pages that pertain to contractors.
