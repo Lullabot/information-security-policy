@@ -16,7 +16,7 @@ Lullabot will not tolerate any misuse of its systems and will discipline anyone 
 Use of any of Lullabot’s resources for any illegal activity will usually be grounds for summary dismissal, and Lullabot will not hesitate to cooperate with any criminal investigation and prosecution that may result from such activity.
 
 
-###Acceptable Use
+### Acceptable Use
 
 Lullabot’s systems exist to support and enable the business. Personal use is allowed. However it must not be in any way detrimental to users own or their colleagues productivity and nor should it result in any direct costs being borne by Lullabot other than for trivial amounts.
 
@@ -42,7 +42,7 @@ Users who have been charged with the management of those systems are responsible
 
 Users must at all times guard against the risk of malware (e.g., viruses, spyware, Trojan horses, rootkits, worms, backdoors) being imported into Lullabot’s systems using best practices for the operating system in use, and must report any actual or suspected malware infection immediately.
 
-###Unacceptable Use
+### Unacceptable Use
 
 All employees should use their own judgment regarding what is unacceptable use of Lullabot’s systems. The activities below are provided as examples of unacceptable use, however it is not exhaustive. Should an employee need to contravene these guidelines in order to perform their role, they should consult with and obtain approval from their manager before proceeding.
 
