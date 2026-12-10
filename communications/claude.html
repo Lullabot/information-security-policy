@@ -604,6 +604,21 @@
 <li>Allowing the desktop app's built-in browser to copy or sync your Chrome login sessions from your real profile.  </li>
 <li>Using any Chrome-driving feature against a browser that holds your work logins, outside the isolated setup above.</li>
 </ul>
+<h2 id="claude-and-gmail">Claude and Gmail</h2>
+<p>The Gmail connector is only allowed to be used in Claude with inbound emails from trusted sources.</p>
+<p>Trusted sources include emails:</p>
+<ul>
+<li>From a lullabot.com email address.</li>
+<li>From a customer domain.</li>
+<li>From public SaaS services like GitHub or Jira, but only when combined with a header or other identifier that identifies a trusted project.</li>
+</ul>
+<p>Trusted sources are not emails that:</p>
+<ul>
+<li>Land in your inbox, with no other filters.</li>
+<li>Are notifications from public sources, such as public issues on GitHub.</li>
+<li>Marketing, email list, or other bulk sources of emails.</li>
+</ul>
+<p>To mark an email as trusted, add the <code>claude-ok</code> label to it.</p>
 </body></html>
                                 
                                 </section>
@@ -645,7 +660,7 @@
     </div>
 
     
-    <script type="application/json" id="honkit-page-context">{"page":{"title":"Claude at Lullabot","level":"1.5.4","depth":2,"next":{"title":"Client Email Groups","level":"1.5.5","depth":2,"path":"communications/email_groups.md","ref":"communications/email_groups.md","articles":[]},"previous":{"title":"Security in the Cloud","level":"1.5.3","depth":2,"path":"communications/cloud.md","ref":"communications/cloud.md","articles":[]},"dir":"ltr"},"config":{"plugins":["-sharing","typekit@0.0.2","collapsible-menu","todo"],"styles":{"website":"_styles/website.css"},"pluginsConfig":{"typekit":{"kitID":"ceq6qcn"},"collapsible-menu":{},"todo":{},"highlight":{},"search":{},"lunr":{"maxIndexSize":1000000,"ignoreSpecialCharacters":false},"fontsettings":{"theme":"white","family":"sans","size":2},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","markdown":{},"pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"Security Policy","links":{"sidebar":{"Download":"/security.pdf","GitHub":"https://github.com/Lullabot/information-security-policy"}},"gitbook":"*"},"file":{"path":"communications/claude.md","mtime":"2026-12-10T10:03:00.924Z","type":"markdown"},"gitbook":{"version":"8.1.0","time":"2026-12-10T10:03:33.234Z"},"basePath":"..","book":{"language":""}}</script>
+    <script type="application/json" id="honkit-page-context">{"page":{"title":"Claude at Lullabot","level":"1.5.4","depth":2,"next":{"title":"Client Email Groups","level":"1.5.5","depth":2,"path":"communications/email_groups.md","ref":"communications/email_groups.md","articles":[]},"previous":{"title":"Security in the Cloud","level":"1.5.3","depth":2,"path":"communications/cloud.md","ref":"communications/cloud.md","articles":[]},"dir":"ltr"},"config":{"plugins":["-sharing","typekit@0.0.2","collapsible-menu","todo"],"styles":{"website":"_styles/website.css"},"pluginsConfig":{"typekit":{"kitID":"ceq6qcn"},"collapsible-menu":{},"todo":{},"highlight":{},"search":{},"lunr":{"maxIndexSize":1000000,"ignoreSpecialCharacters":false},"fontsettings":{"theme":"white","family":"sans","size":2},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","markdown":{},"pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"Security Policy","links":{"sidebar":{"Download":"/security.pdf","GitHub":"https://github.com/Lullabot/information-security-policy"}},"gitbook":"*"},"file":{"path":"communications/claude.md","mtime":"2026-12-10T21:50:08.701Z","type":"markdown"},"gitbook":{"version":"8.1.0","time":"2026-12-10T21:50:34.629Z"},"basePath":"..","book":{"language":""}}</script>
 </div>
 
         
