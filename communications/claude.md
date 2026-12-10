@@ -110,16 +110,18 @@ The following are not permitted:
 
 ## Claude and Gmail
 
-The Gmail connector is allowed to be used with Claude, but only with inbound emails from trusted sources. Emails must have a `claude-ok` label applied to be read by Claude.
+The Gmail connector is only allowed to be used in Claude with inbound emails from trusted sources.
 
-Labeling with the `claude-ok` label is permitted where the email domain or other header accurately identifies a trusted source. Trusted sources include emails:
+Trusted sources include emails:
 
 - From a lullabot.com email address.
 - From a customer domain.
 - From public SaaS services like GitHub or Jira, but only when combined with a header or other identifier that identifies a trusted project.
 
-Do not apply the `claude-ok` label to emails that:
+Trusted sources are not emails that:
 
 - Land in your inbox, with no other filters.
-- Email notifications from public sources, such as public issues on GitHub.
+- Are notifications from public sources, such as public issues on GitHub.
 - Marketing, email list, or other bulk sources of emails.
+
+To mark an email as trusted, add the `claude-ok` label to it.
