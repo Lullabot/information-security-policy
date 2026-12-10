@@ -108,3 +108,18 @@ The following are not permitted:
 - Allowing the desktop app's built-in browser to copy or sync your Chrome login sessions from your real profile.  
 - Using any Chrome-driving feature against a browser that holds your work logins, outside the isolated setup above.
 
+## Claude and Gmail
+
+The Gmail connector is allowed to be used with Claude, but only with inbound emails from trusted sources. Emails must have a `claude-ok` label applied to be read by Claude.
+
+Labeling with the `claude-ok` label is permitted where the email domain or other header accurately identifies a trusted source. Trusted sources include emails:
+
+- From a lullabot.com email address.
+- From a customer domain.
+- From public SaaS services like GitHub or Jira, but only when combined with a header or other identifier that identifies a trusted project.
+
+Do not apply the `claude-ok` label to emails that:
+
+- Land in your inbox, with no other filters.
+- Email notifications from public sources, such as public issues on GitHub.
+- Marketing, email list, or other bulk sources of emails.
