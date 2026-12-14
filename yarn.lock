@@ -2375,10 +2375,10 @@ space-separated-tokens@^2.0.0:
   resolved "https://registry.yarnpkg.com/space-separated-tokens/-/space-separated-tokens-2.0.2.tgz#1ecd9d2350a3844572c3f4a312bceb018348859f"
   integrity sha512-PEGlAwrG8yXGXRjW32fGbg66JAlOAwbObuqVoJpv/mRgoWDQfgH1wDPvtzWyUSNAXBGSk8h755YDbbcEy3SH2Q==
 
-spellchecker-cli@^7.0.6:
-  version "7.0.6"
-  resolved "https://registry.yarnpkg.com/spellchecker-cli/-/spellchecker-cli-7.0.6.tgz#0af4bec4126907eef366dcfacecf3d1de6b5809f"
-  integrity sha512-nAI1DUtN93TIEo0aq++/m+8Cs2qwNTYcKmNAqRJNOaHNUd1XMaYSNEZxptyQ/MZ8VWTSLQvjvNz61l1+fR5u7Q==
+spellchecker-cli@^7.0.7:
+  version "7.0.7"
+  resolved "https://registry.yarnpkg.com/spellchecker-cli/-/spellchecker-cli-7.0.7.tgz#11bdaf3f474bed3149a9148c7c7775c0ae04c51a"
+  integrity sha512-VIAOfjS7nyxpsE9nVbhhguWmFtybAj5+3oTSGUo4IV4hNJnnHcAbVTNlpoYF/kLL1fiVk6Cx3RyMUDzs2T+F8w==
   dependencies:
     chalk "^5.6.2"
     command-line-args "^6.0.1"
