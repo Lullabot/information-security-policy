@@ -17,58 +17,58 @@
     asciidoctor-opal-runtime "0.3.4"
     unxhr "~1.2"
 
-"@honkit/asciidoc@8.1.0":
-  version "8.1.0"
-  resolved "https://registry.yarnpkg.com/@honkit/asciidoc/-/asciidoc-8.1.0.tgz#4899cc9914a5fcb15cb8201f6c075f8164b993fb"
-  integrity sha512-H0M386pESsM/IwZq8e0HmHZFKFiWmxnHgkOV3wutRh0X5f3feCKJ0TZPkaagvYwO3OK6HiytstnXrF3+srXGrw==
+"@honkit/asciidoc@8.2.0":
+  version "8.2.0"
+  resolved "https://registry.yarnpkg.com/@honkit/asciidoc/-/asciidoc-8.2.0.tgz#4f1016ad37716235e62e662d28abd8b3cf7e5912"
+  integrity sha512-fvhHHIiMhTrsiTVCFshqLBhMeyfo08SpeOf2Qw2lkB2qVBfsPEMho1YbQhAHho2WwC9tgNShSNb2CmKE19rWrw==
   dependencies:
-    "@honkit/html" "8.1.0"
+    "@honkit/html" "8.2.0"
     asciidoctor "^2.2.8"
 
-"@honkit/honkit-plugin-fontsettings@8.1.0":
-  version "8.1.0"
-  resolved "https://registry.yarnpkg.com/@honkit/honkit-plugin-fontsettings/-/honkit-plugin-fontsettings-8.1.0.tgz#658284301bd241e339b08322d624ef13ee2beb7e"
-  integrity sha512-2rbTY/ED0aBA8sDZekUTQYobayK6rUguyCktpv6Ehw15Lx6ONsi4MH3Toxq2fP/UtEOQkiDEH6Sl0K6vAdDFaQ==
+"@honkit/honkit-plugin-fontsettings@8.2.0":
+  version "8.2.0"
+  resolved "https://registry.yarnpkg.com/@honkit/honkit-plugin-fontsettings/-/honkit-plugin-fontsettings-8.2.0.tgz#0136d3429a7c37fe1c4cf7542d02db1dcad14ca7"
+  integrity sha512-cFs1qK2kSnnBf0bD/NeQr2L78pl8nYbROn5ghN2wvTgdQ+DYaQI3I7UuP0fssP/Fq51jVWtZbGsxRgWjfNetFQ==
 
-"@honkit/honkit-plugin-highlight@8.1.0":
-  version "8.1.0"
-  resolved "https://registry.yarnpkg.com/@honkit/honkit-plugin-highlight/-/honkit-plugin-highlight-8.1.0.tgz#cdfde313d0405816c20e7c811947341d9949f45b"
-  integrity sha512-ElbiQn7vNjRPS3oDYU36E/wvfn4H5/c3I8ERaqVTNCsw6chgClNcWQBXMVe+VJFBgKWquUebY30j+d19QFwQDA==
+"@honkit/honkit-plugin-highlight@8.2.0":
+  version "8.2.0"
+  resolved "https://registry.yarnpkg.com/@honkit/honkit-plugin-highlight/-/honkit-plugin-highlight-8.2.0.tgz#56bb48b9adb5c4e2bfbf1dc405ae5d94cc5968dc"
+  integrity sha512-MLr3SRLfvnSW5Cg76JkHSSuKy1+Bn1tbYJBomYnEaST7YnOib8oPhCYJLaIqKWq1ijif6ju49TZfkSpk8cu8nQ==
   dependencies:
     highlight.js "^11.10.0"
 
-"@honkit/honkit-plugin-lunr@8.1.0":
-  version "8.1.0"
-  resolved "https://registry.yarnpkg.com/@honkit/honkit-plugin-lunr/-/honkit-plugin-lunr-8.1.0.tgz#54f7874580716fadbad105d8bab05fdfb818b7e4"
-  integrity sha512-GgaXyRkjJftD5JXFqaSzFJs3ry4SvvUwaSSoRrExG5+ykWuLQ+aJV4NSBfC2kVCdLtv9sFCkJpETe0UZuB3TQA==
+"@honkit/honkit-plugin-lunr@8.2.0":
+  version "8.2.0"
+  resolved "https://registry.yarnpkg.com/@honkit/honkit-plugin-lunr/-/honkit-plugin-lunr-8.2.0.tgz#23fbf2b4084b9f22cfcb86c86879f9301a58dbd2"
+  integrity sha512-Woz+5uFVs3iQ8uBNWwtky1KHdOreoYftl6UetPJQWrYpDXKOo67stQtbLUGYSovoRDJ4jbL2jVMzRyCeL/O/KA==
   dependencies:
     html-entities "1.2.0"
     lunr "0.5.12"
 
-"@honkit/honkit-plugin-search@8.1.0":
-  version "8.1.0"
-  resolved "https://registry.yarnpkg.com/@honkit/honkit-plugin-search/-/honkit-plugin-search-8.1.0.tgz#c7246c5165c934715b7e163e8faf9e8e3d6bdaa6"
-  integrity sha512-OL0MpFKpWap3OnOf0qBvKHh3LEWTfvnVKvdDBnI/hoG0eywlN5EgMhPobxLqwHpALYLaCPNfUej0wdSQIBvF/Q==
+"@honkit/honkit-plugin-search@8.2.0":
+  version "8.2.0"
+  resolved "https://registry.yarnpkg.com/@honkit/honkit-plugin-search/-/honkit-plugin-search-8.2.0.tgz#490c6da5cdef548dc3bd6ddc439b9c19942c834d"
+  integrity sha512-mb9qUV8Goz1FAEm2uQdr6If7fsRTQ5UiW6YrHa1YkGc/h8k5rJ4xijEjpJF9AiY1S2x5FnlGoWEP35mKfiAong==
 
-"@honkit/honkit-plugin-theme-default@8.1.0":
-  version "8.1.0"
-  resolved "https://registry.yarnpkg.com/@honkit/honkit-plugin-theme-default/-/honkit-plugin-theme-default-8.1.0.tgz#d05c563e0c112a34bf6d8280abecf9d684104250"
-  integrity sha512-aeBCJoNqshY6uv7a+TYMBnW8lugTxuEO1pD4WL4Y06b5OVOHzfDprH+TsIq2E6zi1u1hpTMBdPdbdOELvpYP7A==
+"@honkit/honkit-plugin-theme-default@8.2.0":
+  version "8.2.0"
+  resolved "https://registry.yarnpkg.com/@honkit/honkit-plugin-theme-default/-/honkit-plugin-theme-default-8.2.0.tgz#9f7934db5ce498d41a8fd5ae4ffd3e1b9f4a28e8"
+  integrity sha512-dp8Qrjybud65qeX4xbh/+XyZ92ivw9ykGVoHhG6jEpFO6BI9+Bb4Q2n2wS6o0tQnNfNLef8Rf3xYjgMyqkb1eA==
 
-"@honkit/html@8.1.0":
-  version "8.1.0"
-  resolved "https://registry.yarnpkg.com/@honkit/html/-/html-8.1.0.tgz#9623f01790b1e73547396e0ab105068ffa910756"
-  integrity sha512-wLcwkSyR1luUx379E8nN44WLtwdZcNfjgVr5QuGXkN15IKltH/hnqYVd9RH0eWq29KZTPGrzdZen6LQaJ5pR1A==
+"@honkit/html@8.2.0":
+  version "8.2.0"
+  resolved "https://registry.yarnpkg.com/@honkit/html/-/html-8.2.0.tgz#12dd8b40558ad7e9b5194a84e1b392ca437e2ca0"
+  integrity sha512-jO8WAHmBU05LOZ6bZUJPJLeNiivVnv5PQl6eP4/c2eZIrfJ19E4eq2+0K180TmKvJivWg35oWG2CmsgkXv0iWw==
   dependencies:
     cheerio "^1.0.0"
     lodash "^4.18.1"
 
-"@honkit/markdown@8.1.0":
-  version "8.1.0"
-  resolved "https://registry.yarnpkg.com/@honkit/markdown/-/markdown-8.1.0.tgz#5bc844a9932221c82fb188def281067e1d2277b9"
-  integrity sha512-vVuVI0KArY9Prskaul1/KBjmDXYvNN0zLMNo7e8rIRLbIhPbC1yhE3FvXDiiPgqJXfIUgL/yBUjKAbj2qIgQgw==
+"@honkit/markdown@8.2.0":
+  version "8.2.0"
+  resolved "https://registry.yarnpkg.com/@honkit/markdown/-/markdown-8.2.0.tgz#5ee25973e0b551ffed8048f35be021f0a45c6bd7"
+  integrity sha512-Haorm0yjXACD7gfKZ8MZp8J/jRpF1FQYvcgZAbazRF1NNrZPdIaKTmfQ7HWvcxTc7AuvPmiUgG+4WBb2F6FdLQ==
   dependencies:
-    "@honkit/html" "8.1.0"
+    "@honkit/html" "8.2.0"
     markdown-escape "^1.1.0"
     marked "18.3.0"
     marked-cjk-friendly "0.1.3"
@@ -1123,19 +1123,19 @@ highlight.js@^11.13.0:
   resolved "https://registry.yarnpkg.com/highlight.js/-/highlight.js-11.13.0.tgz#f79d6c17aa766f84c6c5d972b5efd1ca4231b906"
   integrity sha512-eyn4tCkC3kKevzvqd8cCxa2q32BRvWj9unB3+4X+2O1JYYuet+bOcKi5eSmnj/T4efffovvinVoYZa0qO/PgQw==
 
-honkit@^8.1.0:
-  version "8.1.0"
-  resolved "https://registry.yarnpkg.com/honkit/-/honkit-8.1.0.tgz#069496b05f2c7def81b3854305e181f0ad900815"
-  integrity sha512-Gpk0F+6tiBCgzWRDTBnFqk9D2I3UqAMD9FFAWgr3oaWHXqNyhUoTiX5XHwmVwP844Zxz0bPLlU8XUo7pFGTD4A==
+honkit@^8.2.0:
+  version "8.2.0"
+  resolved "https://registry.yarnpkg.com/honkit/-/honkit-8.2.0.tgz#e51d6a88c215133278960bc8409c2db5e14c0815"
+  integrity sha512-odn3R0PVN55kb5IytKFZGsdq8rtuf8jgj9Yz0R9movReBvkNJLmA/GU1gQ4Dhw7W6ap66bG1/h4iOTFMXpr1XQ==
   dependencies:
-    "@honkit/asciidoc" "8.1.0"
-    "@honkit/honkit-plugin-fontsettings" "8.1.0"
-    "@honkit/honkit-plugin-highlight" "8.1.0"
-    "@honkit/honkit-plugin-lunr" "8.1.0"
-    "@honkit/honkit-plugin-search" "8.1.0"
-    "@honkit/honkit-plugin-theme-default" "8.1.0"
-    "@honkit/html" "8.1.0"
-    "@honkit/markdown" "8.1.0"
+    "@honkit/asciidoc" "8.2.0"
+    "@honkit/honkit-plugin-fontsettings" "8.2.0"
+    "@honkit/honkit-plugin-highlight" "8.2.0"
+    "@honkit/honkit-plugin-lunr" "8.2.0"
+    "@honkit/honkit-plugin-search" "8.2.0"
+    "@honkit/honkit-plugin-theme-default" "8.2.0"
+    "@honkit/html" "8.2.0"
+    "@honkit/markdown" "8.2.0"
     cheerio "^1.0.0"
     chokidar "^3.6.0"
     commander "^5.1.0"
